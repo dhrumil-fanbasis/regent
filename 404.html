@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/regent/style.css"><link rel="icon" href="/regent/icon.png"><title>Regent</title></head><body><main>
+<nav><a class="wordmark" href="/regent/"><img src="/regent/icon.png" width="28" height="28" style="border-radius:7px" alt="">Regent</a></nav>
+<div id="invite" hidden><h1>Solve with <span id="who">a friend</span>.</h1><p class="muted">Your streak counts together: a day counts when you both solve. Open this link on your iPhone with Regent installed, or get the app first.</p>
+<a class="btn" id="open" href="#">Open in Regent</a> <a class="btn" href="https://apps.apple.com/app/id6830811787" style="margin-left:8px">Get Regent</a>
+<p class="muted" style="margin-top:18px">Or type the code under Friends → Have a friend's code? <strong id="code"></strong></p></div>
+<div id="missing"><h1>Nothing here.</h1><p class="muted">That page doesn't exist. <a href="/regent/">Back to Regent</a>.</p></div>
+<script>
+var m=location.pathname.match(/\/f\/([A-Z0-9]{6})\/?$/i);
+if(m){var c=m[1].toUpperCase();document.getElementById('code').textContent=c;document.getElementById('open').href='regent://f/'+c;document.getElementById('invite').hidden=false;document.getElementById('missing').hidden=true;setTimeout(function(){location.href='regent://f/'+c},400);}
+</script>
+<footer>© 2026 Dhrumil Shah · <a href="/regent/privacy.html">Privacy</a> · <a href="/regent/terms.html">Terms</a> · <a href="/regent/support.html">Support</a></footer></main></body></html>
